@@ -5,12 +5,12 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>3.5.0</version>
+		<version>3.5.11</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>edu.wisc.union</groupId>
 	<artifactId>websiteBackend</artifactId>
-	<version>1.4.0</version>
+	<version>2.0.0</version>
 	<name>WUD Games Website Backend</name>
 	<description>Internal Testing Project</description>
 	<url/>
